@@ -92,7 +92,10 @@ pnpm install
 pnpm test
 ```
 
-The E2E suite tests the `Client` and `Gateway` classes against a live server.
+The E2E suite covers the REST client (`Client`) and WebSocket gateway
+(`Gateway`) against a live server. Tests are run with vitest and include
+transfers, payment requests, event pagination, idempotency, and real-time
+event delivery over WebSocket.
 
 ## Development
 
