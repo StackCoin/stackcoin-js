@@ -17,7 +17,7 @@
   },
   "scripts": {
     "build": "tsup",
-    "generate": "openapi-typescript ../../openapi.json -o src/schema.d.ts",
+    "generate": "openapi-typescript ../StackCoin/openapi.json -o src/schema.d.ts",
     "typecheck": "tsc --noEmit",
     "prepublishOnly": "pnpm run build"
   },
