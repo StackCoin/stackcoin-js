@@ -4,1767 +4,1771 @@
  */
 
 export interface paths {
-    "/api/discord/bot": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get the StackCoin Discord bot
-         * @description Returns the Discord user ID of the StackCoin bot that sends DMs.
-         */
-        get: operations["stackcoin_discord_bot"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+  "/api/discord/bot": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/discord/guild/{snowflake}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get Discord guild by snowflake
-         * @description Retrieves a single Discord guild by its snowflake ID.
-         */
-        get: operations["stackcoin_discord_guild"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get the StackCoin Discord bot
+     * @description Returns the Discord user ID of the StackCoin bot that sends DMs.
+     */
+    get: operations["stackcoin_discord_bot"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/discord/guild/{snowflake}": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/discord/guilds": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get Discord guilds
-         * @description Retrieves Discord guilds with optional filtering and pagination.
-         */
-        get: operations["stackcoin_discord_guilds"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get Discord guild by snowflake
+     * @description Retrieves a single Discord guild by its snowflake ID.
+     */
+    get: operations["stackcoin_discord_guild"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/discord/guilds": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/events": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get events for the authenticated user
-         * @description Returns events since the given ID, ordered by ID ascending. Used for polling and cursor-based pagination.
-         */
-        get: operations["stackcoin_events"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get Discord guilds
+     * @description Retrieves Discord guilds with optional filtering and pagination.
+     */
+    get: operations["stackcoin_discord_guilds"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/events": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/request/{request_id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get request by ID
-         * @description Retrieves a single request by its ID.
-         */
-        get: operations["stackcoin_request"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get events for the authenticated user
+     * @description Returns events since the given ID, ordered by ID ascending. Used for polling and cursor-based pagination.
+     */
+    get: operations["stackcoin_events"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/request/{request_id}": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/requests": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get requests for the authenticated user
-         * @description Retrieves requests involving the authenticated user, with optional filtering and pagination.
-         */
-        get: operations["stackcoin_requests"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get request by ID
+     * @description Retrieves a single request by its ID.
+     */
+    get: operations["stackcoin_request"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/requests": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/requests/{request_id}/accept": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /**
-         * Accept a STK request
-         * @description Accepts a pending STK request, creating a transaction.
-         */
-        post: operations["stackcoin_accept_request"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get requests for the authenticated user
+     * @description Retrieves requests involving the authenticated user, with optional filtering and pagination.
+     */
+    get: operations["stackcoin_requests"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/requests/{request_id}/accept": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/requests/{request_id}/deny": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /**
-         * Deny a STK request
-         * @description Denies a pending STK request without creating a transaction.
-         */
-        post: operations["stackcoin_deny_request"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    get?: never;
+    put?: never;
+    /**
+     * Accept a STK request
+     * @description Accepts a pending STK request, creating a transaction.
+     */
+    post: operations["stackcoin_accept_request"];
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/requests/{request_id}/deny": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/transaction/{transaction_id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get transaction by ID
-         * @description Retrieves a single transaction by its ID.
-         */
-        get: operations["stackcoin_transaction"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    get?: never;
+    put?: never;
+    /**
+     * Deny a STK request
+     * @description Denies a pending STK request without creating a transaction.
+     */
+    post: operations["stackcoin_deny_request"];
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/transaction/{transaction_id}": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/transactions": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get transactions for the authenticated user
-         * @description Retrieves transactions involving the authenticated user, with optional filtering and pagination.
-         */
-        get: operations["stackcoin_transactions"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get transaction by ID
+     * @description Retrieves a single transaction by its ID.
+     */
+    get: operations["stackcoin_transaction"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/transactions": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/user/me": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get authenticated user's profile
-         * @description Returns the full profile of the authenticated bot user.
-         */
-        get: operations["stackcoin_user_me"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get transactions for the authenticated user
+     * @description Retrieves transactions involving the authenticated user, with optional filtering and pagination.
+     */
+    get: operations["stackcoin_transactions"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/user/me": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/user/{user_id}": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get user by ID
-         * @description Retrieves a single user by their ID.
-         */
-        get: operations["stackcoin_user"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get authenticated user's profile
+     * @description Returns the full profile of the authenticated bot user.
+     */
+    get: operations["stackcoin_user_me"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/user/{user_id}": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/user/{user_id}/request": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /**
-         * Create a STK request
-         * @description Creates a request for STK from a specified user.
-         */
-        post: operations["stackcoin_create_request"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    /**
+     * Get user by ID
+     * @description Retrieves a single user by their ID.
+     */
+    get: operations["stackcoin_user"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/user/{user_id}/request": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/user/{user_id}/send": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        get?: never;
-        put?: never;
-        /**
-         * Send STK to a user
-         * @description Transfers STK from the authenticated user to a specified user.
-         */
-        post: operations["stackcoin_send_stk"];
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    get?: never;
+    put?: never;
+    /**
+     * Create a STK request
+     * @description Creates a request for STK from a specified user.
+     */
+    post: operations["stackcoin_create_request"];
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/user/{user_id}/send": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    "/api/users": {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        /**
-         * Get users
-         * @description Retrieves users with optional filtering and pagination.
-         */
-        get: operations["stackcoin_users"];
-        put?: never;
-        post?: never;
-        delete?: never;
-        options?: never;
-        head?: never;
-        patch?: never;
-        trace?: never;
+    get?: never;
+    put?: never;
+    /**
+     * Send STK to a user
+     * @description Transfers STK from the authenticated user to a specified user.
+     */
+    post: operations["stackcoin_send_stk"];
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
+  "/api/users": {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
+    /**
+     * Get users
+     * @description Retrieves users with optional filtering and pagination.
+     */
+    get: operations["stackcoin_users"];
+    put?: never;
+    post?: never;
+    delete?: never;
+    options?: never;
+    head?: never;
+    patch?: never;
+    trace?: never;
+  };
 }
 export type webhooks = Record<string, never>;
 export interface components {
-    schemas: {
-        /**
-         * CreateRequestParams
-         * @description Parameters for creating a STK request
-         * @example {
-         *       "amount": 200,
-         *       "label": "Payment request"
-         *     }
-         */
-        CreateRequestParams: {
-            /** @description Amount of STK to request */
-            amount: number;
-            /** @description Optional request label */
-            label?: string | null;
-        };
-        /**
-         * CreateRequestResponse
-         * @description Response schema for creating a request
-         * @example {
-         *       "amount": 200,
-         *       "request_id": 789,
-         *       "requested_at": "2019-09-12T12:34:55Z",
-         *       "requester": {
-         *         "id": 123,
-         *         "username": "johndoe"
-         *       },
-         *       "responder": {
-         *         "id": 456,
-         *         "username": "janedoe"
-         *       },
-         *       "status": "pending",
-         *       "success": true
-         *     }
-         */
-        CreateRequestResponse: {
-            /** @description Requested amount */
-            amount: number;
-            /** @description Created request ID */
-            request_id: number;
-            /**
-             * Format: date-time
-             * @description Request timestamp
-             */
-            requested_at: string;
-            requester: {
-                /** @description Requester user ID */
-                id?: number;
-                /** @description Requester username */
-                username?: string;
-            };
-            responder: {
-                /** @description Responder user ID */
-                id?: number;
-                /** @description Responder username */
-                username?: string;
-            };
-            /** @description Request status */
-            status: string;
-            /** @description Whether the operation succeeded */
-            success: boolean;
-        };
-        /**
-         * DiscordBotResponse
-         * @description Response containing the StackCoin Discord bot's user ID
-         * @example {
-         *       "discord_id": "123456789012345678"
-         *     }
-         */
-        DiscordBotResponse: {
-            /** @description The Discord snowflake ID of the StackCoin bot */
-            discord_id: string;
-        };
-        /**
-         * DiscordGuild
-         * @description A Discord guild
-         * @example {
-         *       "designated_channel_snowflake": "987654321098765432",
-         *       "id": 123,
-         *       "last_updated": "2019-09-12T12:34:55Z",
-         *       "name": "My Discord Server",
-         *       "snowflake": "123456789012345678"
-         *     }
-         */
-        DiscordGuild: {
-            /** @description Designated channel snowflake ID */
-            designated_channel_snowflake?: string | null;
-            /** @description Guild ID */
-            id: number;
-            /**
-             * Format: date-time
-             * @description Last updated timestamp
-             */
-            last_updated: string;
-            /** @description Guild name */
-            name: string;
-            /** @description Discord guild snowflake ID */
-            snowflake: string;
-        };
-        /**
-         * DiscordGuildResponse
-         * @description Response schema for single Discord guild
-         * @example {
-         *       "designated_channel_snowflake": "987654321098765432",
-         *       "id": 123,
-         *       "last_updated": "2019-09-12T12:34:55Z",
-         *       "name": "My Discord Server",
-         *       "snowflake": "123456789012345678"
-         *     }
-         */
-        DiscordGuildResponse: {
-            /** @description Designated channel snowflake ID */
-            designated_channel_snowflake?: string | null;
-            /** @description Guild ID */
-            id: number;
-            /**
-             * Format: date-time
-             * @description Last updated timestamp
-             */
-            last_updated: string;
-            /** @description Guild name */
-            name: string;
-            /** @description Discord guild snowflake ID */
-            snowflake: string;
-        };
-        /**
-         * DiscordGuildsResponse
-         * @description Response schema for multiple Discord guilds
-         * @example {
-         *       "guilds": [
-         *         {
-         *           "designated_channel_snowflake": "987654321098765432",
-         *           "id": 123,
-         *           "last_updated": "2019-09-12T12:34:55Z",
-         *           "name": "My Discord Server",
-         *           "snowflake": "123456789012345678"
-         *         },
-         *         {
-         *           "designated_channel_snowflake": null,
-         *           "id": 456,
-         *           "last_updated": "2019-09-13T10:11:12Z",
-         *           "name": "Another Server",
-         *           "snowflake": "876543210987654321"
-         *         }
-         *       ],
-         *       "pagination": {
-         *         "limit": 20,
-         *         "page": 1,
-         *         "total": 2,
-         *         "total_pages": 1
-         *       }
-         *     }
-         */
-        DiscordGuildsResponse: {
-            /** @description The guilds list */
-            guilds?: components["schemas"]["DiscordGuild"][];
-            pagination?: {
-                /** @description Items per page */
-                limit?: number;
-                /** @description Current page */
-                page?: number;
-                /** @description Total items */
-                total?: number;
-                /** @description Total pages */
-                total_pages?: number;
-            };
-        };
-        /**
-         * ErrorResponse
-         * @description Error response schema
-         * @example {
-         *       "error": "User not found"
-         *     }
-         */
-        ErrorResponse: {
-            /** @description Error message */
-            error: string;
-        };
-        /**
-         * Event
-         * @description A StackCoin event (discriminated by type)
-         */
-        Event: components["schemas"]["TransferCompletedEvent"] | components["schemas"]["RequestCreatedEvent"] | components["schemas"]["RequestAcceptedEvent"] | components["schemas"]["RequestDeniedEvent"];
-        /**
-         * EventsResponse
-         * @description Response schema for listing events
-         */
-        EventsResponse: {
-            /** @description The events list */
-            events: components["schemas"]["Event"][];
-            /** @description Whether more events exist beyond this page */
-            has_more: boolean;
-        };
-        /**
-         * Request
-         * @description A STK request
-         * @example {
-         *       "amount": 200,
-         *       "id": 789,
-         *       "label": "Payment request",
-         *       "requested_at": "2019-09-12T12:34:55Z",
-         *       "requester": {
-         *         "id": 123,
-         *         "username": "johndoe"
-         *       },
-         *       "resolved_at": null,
-         *       "responder": {
-         *         "id": 456,
-         *         "username": "janedoe"
-         *       },
-         *       "status": "pending",
-         *       "transaction_id": null
-         *     }
-         */
-        Request: {
-            /** @description Requested amount */
-            amount: number;
-            /** @description Request ID */
-            id: number;
-            /** @description Request label */
-            label?: string | null;
-            /**
-             * Format: date-time
-             * @description Request timestamp
-             */
-            requested_at: string;
-            requester: {
-                /** @description Requester user ID */
-                id?: number;
-                /** @description Requester username */
-                username?: string;
-            };
-            /**
-             * Format: date-time
-             * @description Resolution timestamp
-             */
-            resolved_at?: string | null;
-            responder: {
-                /** @description Responder user ID */
-                id?: number;
-                /** @description Responder username */
-                username?: string;
-            };
-            /** @description Request status */
-            status: string;
-            /** @description Associated transaction ID */
-            transaction_id?: number | null;
-        };
-        /**
-         * RequestAcceptedData
-         * @description Data payload for request.accepted events
-         */
-        RequestAcceptedData: {
-            /** @description Request amount */
-            amount: number;
-            /** @description Request ID */
-            request_id: number;
-            /** @description New request status */
-            status: string;
-            /** @description Created transaction ID */
-            transaction_id: number;
-        };
-        /**
-         * RequestAcceptedEvent
-         * @description A request.accepted event
-         */
-        RequestAcceptedEvent: {
-            data: components["schemas"]["RequestAcceptedData"];
-            /** @description Event ID */
-            id: number;
-            /**
-             * Format: date-time
-             * @description Event timestamp
-             */
-            inserted_at: string;
-            /**
-             * @description Event type (enum property replaced by openapi-typescript)
-             * @enum {string}
-             */
-            type: "request.accepted";
-        };
-        /**
-         * RequestActionResponse
-         * @description Response schema for request actions (accept/deny)
-         * @example {
-         *       "request_id": 789,
-         *       "resolved_at": "2025-09-12T13:34:55Z",
-         *       "status": "accepted",
-         *       "success": true,
-         *       "transaction_id": 456
-         *     }
-         */
-        RequestActionResponse: {
-            /** @description Request ID */
-            request_id: number;
-            /**
-             * Format: date-time
-             * @description Resolution timestamp
-             */
-            resolved_at: string;
-            /** @description New request status */
-            status: string;
-            /** @description Whether the operation succeeded */
-            success: boolean;
-            /** @description Associated transaction ID */
-            transaction_id?: number | null;
-        };
-        /**
-         * RequestCreatedData
-         * @description Data payload for request.created events
-         */
-        RequestCreatedData: {
-            /** @description Requested amount */
-            amount: number;
-            /** @description Request label */
-            label?: string | null;
-            /** @description Request ID */
-            request_id: number;
-            /** @description Requester user ID */
-            requester_id: number;
-            /** @description Responder user ID */
-            responder_id: number;
-        };
-        /**
-         * RequestCreatedEvent
-         * @description A request.created event
-         */
-        RequestCreatedEvent: {
-            data: components["schemas"]["RequestCreatedData"];
-            /** @description Event ID */
-            id: number;
-            /**
-             * Format: date-time
-             * @description Event timestamp
-             */
-            inserted_at: string;
-            /**
-             * @description Event type (enum property replaced by openapi-typescript)
-             * @enum {string}
-             */
-            type: "request.created";
-        };
-        /**
-         * RequestDeniedData
-         * @description Data payload for request.denied events
-         */
-        RequestDeniedData: {
-            /** @description Request ID */
-            request_id: number;
-            /** @description New request status */
-            status: string;
-        };
-        /**
-         * RequestDeniedEvent
-         * @description A request.denied event
-         */
-        RequestDeniedEvent: {
-            data: components["schemas"]["RequestDeniedData"];
-            /** @description Event ID */
-            id: number;
-            /**
-             * Format: date-time
-             * @description Event timestamp
-             */
-            inserted_at: string;
-            /**
-             * @description Event type (enum property replaced by openapi-typescript)
-             * @enum {string}
-             */
-            type: "request.denied";
-        };
-        /**
-         * RequestResponse
-         * @description Response schema for single request
-         * @example {
-         *       "amount": 200,
-         *       "id": 789,
-         *       "label": "Payment request",
-         *       "requested_at": "2019-09-12T12:34:55Z",
-         *       "requester": {
-         *         "id": 123,
-         *         "username": "johndoe"
-         *       },
-         *       "resolved_at": null,
-         *       "responder": {
-         *         "id": 456,
-         *         "username": "janedoe"
-         *       },
-         *       "status": "pending",
-         *       "transaction_id": null
-         *     }
-         */
-        RequestResponse: {
-            /** @description Requested amount */
-            amount: number;
-            /** @description Request ID */
-            id: number;
-            /** @description Request label */
-            label?: string | null;
-            /**
-             * Format: date-time
-             * @description Request timestamp
-             */
-            requested_at: string;
-            requester: {
-                /** @description Requester user ID */
-                id?: number;
-                /** @description Requester username */
-                username?: string;
-            };
-            /**
-             * Format: date-time
-             * @description Resolution timestamp
-             */
-            resolved_at?: string | null;
-            responder: {
-                /** @description Responder user ID */
-                id?: number;
-                /** @description Responder username */
-                username?: string;
-            };
-            /** @description Request status */
-            status: string;
-            /** @description Associated transaction ID */
-            transaction_id?: number | null;
-        };
-        /**
-         * RequestsResponse
-         * @description Response schema for multiple requests
-         * @example {
-         *       "pagination": {
-         *         "limit": 20,
-         *         "page": 1,
-         *         "total": 1,
-         *         "total_pages": 1
-         *       },
-         *       "requests": [
-         *         {
-         *           "amount": 200,
-         *           "id": 789,
-         *           "label": "Payment request",
-         *           "requested_at": "2019-09-12T12:34:55Z",
-         *           "requester": {
-         *             "id": 123,
-         *             "username": "johndoe"
-         *           },
-         *           "resolved_at": null,
-         *           "responder": {
-         *             "id": 456,
-         *             "username": "janedoe"
-         *           },
-         *           "status": "pending",
-         *           "transaction_id": null
-         *         }
-         *       ]
-         *     }
-         */
-        RequestsResponse: {
-            pagination?: {
-                /** @description Items per page */
-                limit?: number;
-                /** @description Current page */
-                page?: number;
-                /** @description Total items */
-                total?: number;
-                /** @description Total pages */
-                total_pages?: number;
-            };
-            /** @description The requests list */
-            requests?: components["schemas"]["Request"][];
-        };
-        /**
-         * SendStkParams
-         * @description Parameters for sending STK
-         * @example {
-         *       "amount": 100,
-         *       "label": "Payment for services"
-         *     }
-         */
-        SendStkParams: {
-            /** @description Amount of STK to send */
-            amount: number;
-            /** @description Optional transaction label */
-            label?: string | null;
-        };
-        /**
-         * SendStkResponse
-         * @description Response schema for sending STK
-         * @example {
-         *       "amount": 100,
-         *       "from_new_balance": 900,
-         *       "success": true,
-         *       "to_new_balance": 600,
-         *       "transaction_id": 456
-         *     }
-         */
-        SendStkResponse: {
-            /** @description Amount sent */
-            amount: number;
-            /** @description Sender's new balance */
-            from_new_balance: number;
-            /** @description Whether the operation succeeded */
-            success: boolean;
-            /** @description Recipient's new balance */
-            to_new_balance: number;
-            /** @description Created transaction ID */
-            transaction_id: number;
-        };
-        /**
-         * Transaction
-         * @description A STK transaction
-         * @example {
-         *       "amount": 100,
-         *       "from": {
-         *         "id": 123,
-         *         "username": "johndoe"
-         *       },
-         *       "id": 456,
-         *       "label": "Payment for services",
-         *       "time": "2019-09-12T12:34:55Z",
-         *       "to": {
-         *         "id": 789,
-         *         "username": "janedoe"
-         *       }
-         *     }
-         */
-        Transaction: {
-            /** @description Transaction amount */
-            amount: number;
-            from: {
-                /** @description From user ID */
-                id?: number;
-                /** @description From username */
-                username?: string;
-            };
-            /** @description Transaction ID */
-            id: number;
-            /** @description Transaction label */
-            label?: string | null;
-            /**
-             * Format: date-time
-             * @description Transaction timestamp
-             */
-            time: string;
-            to: {
-                /** @description To user ID */
-                id?: number;
-                /** @description To username */
-                username?: string;
-            };
-        };
-        /**
-         * TransactionResponse
-         * @description Response schema for single transaction
-         * @example {
-         *       "amount": 100,
-         *       "from": {
-         *         "id": 123,
-         *         "username": "johndoe"
-         *       },
-         *       "id": 456,
-         *       "label": "Payment for services",
-         *       "time": "2019-09-12T12:34:55Z",
-         *       "to": {
-         *         "id": 789,
-         *         "username": "janedoe"
-         *       }
-         *     }
-         */
-        TransactionResponse: {
-            /** @description Transaction amount */
-            amount: number;
-            from: {
-                /** @description From user ID */
-                id?: number;
-                /** @description From username */
-                username?: string;
-            };
-            /** @description Transaction ID */
-            id: number;
-            /** @description Transaction label */
-            label?: string | null;
-            /**
-             * Format: date-time
-             * @description Transaction timestamp
-             */
-            time: string;
-            to: {
-                /** @description To user ID */
-                id?: number;
-                /** @description To username */
-                username?: string;
-            };
-        };
-        /**
-         * TransactionsResponse
-         * @description Response schema for multiple transactions
-         * @example {
-         *       "pagination": {
-         *         "limit": 20,
-         *         "page": 1,
-         *         "total": 1,
-         *         "total_pages": 1
-         *       },
-         *       "transactions": [
-         *         {
-         *           "amount": 100,
-         *           "from": {
-         *             "id": 123,
-         *             "username": "johndoe"
-         *           },
-         *           "id": 456,
-         *           "label": "Payment for services",
-         *           "time": "2019-09-12T12:34:55Z",
-         *           "to": {
-         *             "id": 789,
-         *             "username": "janedoe"
-         *           }
-         *         }
-         *       ]
-         *     }
-         */
-        TransactionsResponse: {
-            pagination?: {
-                /** @description Items per page */
-                limit?: number;
-                /** @description Current page */
-                page?: number;
-                /** @description Total items */
-                total?: number;
-                /** @description Total pages */
-                total_pages?: number;
-            };
-            /** @description The transactions list */
-            transactions?: components["schemas"]["Transaction"][];
-        };
-        /**
-         * TransferCompletedData
-         * @description Data payload for transfer.completed events
-         */
-        TransferCompletedData: {
-            /** @description Amount transferred */
-            amount: number;
-            /** @description Sender user ID */
-            from_id: number;
-            /** @description Role of the event recipient (sender or receiver) */
-            role: string;
-            /** @description Recipient user ID */
-            to_id: number;
-            /** @description Transaction ID */
-            transaction_id: number;
-        };
-        /**
-         * TransferCompletedEvent
-         * @description A transfer.completed event
-         */
-        TransferCompletedEvent: {
-            data: components["schemas"]["TransferCompletedData"];
-            /** @description Event ID */
-            id: number;
-            /**
-             * Format: date-time
-             * @description Event timestamp
-             */
-            inserted_at: string;
-            /**
-             * @description Event type (enum property replaced by openapi-typescript)
-             * @enum {string}
-             */
-            type: "transfer.completed";
-        };
-        /**
-         * User
-         * @description A StackCoin user
-         * @example {
-         *       "admin": false,
-         *       "balance": 1000,
-         *       "banned": false,
-         *       "id": 123,
-         *       "inserted_at": "2019-09-12T12:34:55Z",
-         *       "updated_at": "2025-09-13T10:11:12Z",
-         *       "username": "johndoe"
-         *     }
-         */
-        User: {
-            /** @description Whether user is an admin */
-            admin: boolean;
-            /** @description User's STK balance */
-            balance: number;
-            /** @description Whether user is banned */
-            banned: boolean;
-            /** @description User ID */
-            id?: number;
-            /**
-             * Format: date-time
-             * @description Creation timestamp
-             */
-            inserted_at?: string;
-            /**
-             * Format: date-time
-             * @description Update timestamp
-             */
-            updated_at?: string;
-            /** @description Username */
-            username: string;
-        };
-        /**
-         * UserResponse
-         * @description Response schema for single user
-         * @example {
-         *       "admin": false,
-         *       "balance": 1000,
-         *       "banned": false,
-         *       "id": 123,
-         *       "inserted_at": "2019-09-12T12:34:55Z",
-         *       "updated_at": "2025-09-13T10:11:12Z",
-         *       "username": "johndoe"
-         *     }
-         */
-        UserResponse: {
-            /** @description Whether user is an admin */
-            admin: boolean;
-            /** @description User's STK balance */
-            balance: number;
-            /** @description Whether user is banned */
-            banned: boolean;
-            /** @description User ID */
-            id?: number;
-            /**
-             * Format: date-time
-             * @description Creation timestamp
-             */
-            inserted_at?: string;
-            /**
-             * Format: date-time
-             * @description Update timestamp
-             */
-            updated_at?: string;
-            /** @description Username */
-            username: string;
-        };
-        /**
-         * UsersResponse
-         * @description Response schema for multiple users
-         * @example {
-         *       "pagination": {
-         *         "limit": 20,
-         *         "page": 1,
-         *         "total": 2,
-         *         "total_pages": 1
-         *       },
-         *       "users": [
-         *         {
-         *           "admin": false,
-         *           "balance": 1000,
-         *           "banned": false,
-         *           "id": 123,
-         *           "username": "johndoe"
-         *         },
-         *         {
-         *           "admin": true,
-         *           "balance": 500,
-         *           "banned": false,
-         *           "id": 456,
-         *           "username": "janedoe"
-         *         }
-         *       ]
-         *     }
-         */
-        UsersResponse: {
-            pagination?: {
-                /** @description Items per page */
-                limit?: number;
-                /** @description Current page */
-                page?: number;
-                /** @description Total items */
-                total?: number;
-                /** @description Total pages */
-                total_pages?: number;
-            };
-            /** @description The users list */
-            users?: components["schemas"]["User"][];
-        };
+  schemas: {
+    /**
+     * CreateRequestParams
+     * @description Parameters for creating a STK request
+     * @example {
+     *       "amount": 200,
+     *       "label": "Payment request"
+     *     }
+     */
+    CreateRequestParams: {
+      /** @description Amount of STK to request */
+      amount: number;
+      /** @description Optional request label */
+      label?: string | null;
     };
-    responses: never;
-    parameters: never;
-    requestBodies: never;
-    headers: never;
-    pathItems: never;
+    /**
+     * CreateRequestResponse
+     * @description Response schema for creating a request
+     * @example {
+     *       "amount": 200,
+     *       "request_id": 789,
+     *       "requested_at": "2019-09-12T12:34:55Z",
+     *       "requester": {
+     *         "id": 123,
+     *         "username": "johndoe"
+     *       },
+     *       "responder": {
+     *         "id": 456,
+     *         "username": "janedoe"
+     *       },
+     *       "status": "pending",
+     *       "success": true
+     *     }
+     */
+    CreateRequestResponse: {
+      /** @description Requested amount */
+      amount: number;
+      /** @description Created request ID */
+      request_id: number;
+      /**
+       * Format: date-time
+       * @description Request timestamp
+       */
+      requested_at: string;
+      requester: {
+        /** @description Requester user ID */
+        id?: number;
+        /** @description Requester username */
+        username?: string;
+      };
+      responder: {
+        /** @description Responder user ID */
+        id?: number;
+        /** @description Responder username */
+        username?: string;
+      };
+      /** @description Request status */
+      status: string;
+      /** @description Whether the operation succeeded */
+      success: boolean;
+    };
+    /**
+     * DiscordBotResponse
+     * @description Response containing the StackCoin Discord bot's user ID
+     * @example {
+     *       "discord_id": "123456789012345678"
+     *     }
+     */
+    DiscordBotResponse: {
+      /** @description The Discord snowflake ID of the StackCoin bot */
+      discord_id: string;
+    };
+    /**
+     * DiscordGuild
+     * @description A Discord guild
+     * @example {
+     *       "designated_channel_snowflake": "987654321098765432",
+     *       "id": 123,
+     *       "last_updated": "2019-09-12T12:34:55Z",
+     *       "name": "My Discord Server",
+     *       "snowflake": "123456789012345678"
+     *     }
+     */
+    DiscordGuild: {
+      /** @description Designated channel snowflake ID */
+      designated_channel_snowflake?: string | null;
+      /** @description Guild ID */
+      id: number;
+      /**
+       * Format: date-time
+       * @description Last updated timestamp
+       */
+      last_updated: string;
+      /** @description Guild name */
+      name: string;
+      /** @description Discord guild snowflake ID */
+      snowflake: string;
+    };
+    /**
+     * DiscordGuildResponse
+     * @description Response schema for single Discord guild
+     * @example {
+     *       "designated_channel_snowflake": "987654321098765432",
+     *       "id": 123,
+     *       "last_updated": "2019-09-12T12:34:55Z",
+     *       "name": "My Discord Server",
+     *       "snowflake": "123456789012345678"
+     *     }
+     */
+    DiscordGuildResponse: {
+      /** @description Designated channel snowflake ID */
+      designated_channel_snowflake?: string | null;
+      /** @description Guild ID */
+      id: number;
+      /**
+       * Format: date-time
+       * @description Last updated timestamp
+       */
+      last_updated: string;
+      /** @description Guild name */
+      name: string;
+      /** @description Discord guild snowflake ID */
+      snowflake: string;
+    };
+    /**
+     * DiscordGuildsResponse
+     * @description Response schema for multiple Discord guilds
+     * @example {
+     *       "guilds": [
+     *         {
+     *           "designated_channel_snowflake": "987654321098765432",
+     *           "id": 123,
+     *           "last_updated": "2019-09-12T12:34:55Z",
+     *           "name": "My Discord Server",
+     *           "snowflake": "123456789012345678"
+     *         },
+     *         {
+     *           "designated_channel_snowflake": null,
+     *           "id": 456,
+     *           "last_updated": "2019-09-13T10:11:12Z",
+     *           "name": "Another Server",
+     *           "snowflake": "876543210987654321"
+     *         }
+     *       ],
+     *       "pagination": {
+     *         "limit": 20,
+     *         "page": 1,
+     *         "total": 2,
+     *         "total_pages": 1
+     *       }
+     *     }
+     */
+    DiscordGuildsResponse: {
+      /** @description The guilds list */
+      guilds?: components["schemas"]["DiscordGuild"][];
+      pagination?: {
+        /** @description Items per page */
+        limit?: number;
+        /** @description Current page */
+        page?: number;
+        /** @description Total items */
+        total?: number;
+        /** @description Total pages */
+        total_pages?: number;
+      };
+    };
+    /**
+     * ErrorResponse
+     * @description Error response schema
+     * @example {
+     *       "error": "User not found"
+     *     }
+     */
+    ErrorResponse: {
+      /** @description Error message */
+      error: string;
+    };
+    /**
+     * Event
+     * @description A StackCoin event (discriminated by type)
+     */
+    Event:
+      | components["schemas"]["TransferCompletedEvent"]
+      | components["schemas"]["RequestCreatedEvent"]
+      | components["schemas"]["RequestAcceptedEvent"]
+      | components["schemas"]["RequestDeniedEvent"];
+    /**
+     * EventsResponse
+     * @description Response schema for listing events
+     */
+    EventsResponse: {
+      /** @description The events list */
+      events: components["schemas"]["Event"][];
+      /** @description Whether more events exist beyond this page */
+      has_more: boolean;
+    };
+    /**
+     * Request
+     * @description A STK request
+     * @example {
+     *       "amount": 200,
+     *       "id": 789,
+     *       "label": "Payment request",
+     *       "requested_at": "2019-09-12T12:34:55Z",
+     *       "requester": {
+     *         "id": 123,
+     *         "username": "johndoe"
+     *       },
+     *       "resolved_at": null,
+     *       "responder": {
+     *         "id": 456,
+     *         "username": "janedoe"
+     *       },
+     *       "status": "pending",
+     *       "transaction_id": null
+     *     }
+     */
+    Request: {
+      /** @description Requested amount */
+      amount: number;
+      /** @description Request ID */
+      id: number;
+      /** @description Request label */
+      label?: string | null;
+      /**
+       * Format: date-time
+       * @description Request timestamp
+       */
+      requested_at: string;
+      requester: {
+        /** @description Requester user ID */
+        id?: number;
+        /** @description Requester username */
+        username?: string;
+      };
+      /**
+       * Format: date-time
+       * @description Resolution timestamp
+       */
+      resolved_at?: string | null;
+      responder: {
+        /** @description Responder user ID */
+        id?: number;
+        /** @description Responder username */
+        username?: string;
+      };
+      /** @description Request status */
+      status: string;
+      /** @description Associated transaction ID */
+      transaction_id?: number | null;
+    };
+    /**
+     * RequestAcceptedData
+     * @description Data payload for request.accepted events
+     */
+    RequestAcceptedData: {
+      /** @description Request amount */
+      amount: number;
+      /** @description Request ID */
+      request_id: number;
+      /** @description New request status */
+      status: string;
+      /** @description Created transaction ID */
+      transaction_id: number;
+    };
+    /**
+     * RequestAcceptedEvent
+     * @description A request.accepted event
+     */
+    RequestAcceptedEvent: {
+      data: components["schemas"]["RequestAcceptedData"];
+      /** @description Event ID */
+      id: number;
+      /**
+       * Format: date-time
+       * @description Event timestamp
+       */
+      inserted_at: string;
+      /**
+       * @description Event type (enum property replaced by openapi-typescript)
+       * @enum {string}
+       */
+      type: "request.accepted";
+    };
+    /**
+     * RequestActionResponse
+     * @description Response schema for request actions (accept/deny)
+     * @example {
+     *       "request_id": 789,
+     *       "resolved_at": "2025-09-12T13:34:55Z",
+     *       "status": "accepted",
+     *       "success": true,
+     *       "transaction_id": 456
+     *     }
+     */
+    RequestActionResponse: {
+      /** @description Request ID */
+      request_id: number;
+      /**
+       * Format: date-time
+       * @description Resolution timestamp
+       */
+      resolved_at: string;
+      /** @description New request status */
+      status: string;
+      /** @description Whether the operation succeeded */
+      success: boolean;
+      /** @description Associated transaction ID */
+      transaction_id?: number | null;
+    };
+    /**
+     * RequestCreatedData
+     * @description Data payload for request.created events
+     */
+    RequestCreatedData: {
+      /** @description Requested amount */
+      amount: number;
+      /** @description Request label */
+      label?: string | null;
+      /** @description Request ID */
+      request_id: number;
+      /** @description Requester user ID */
+      requester_id: number;
+      /** @description Responder user ID */
+      responder_id: number;
+    };
+    /**
+     * RequestCreatedEvent
+     * @description A request.created event
+     */
+    RequestCreatedEvent: {
+      data: components["schemas"]["RequestCreatedData"];
+      /** @description Event ID */
+      id: number;
+      /**
+       * Format: date-time
+       * @description Event timestamp
+       */
+      inserted_at: string;
+      /**
+       * @description Event type (enum property replaced by openapi-typescript)
+       * @enum {string}
+       */
+      type: "request.created";
+    };
+    /**
+     * RequestDeniedData
+     * @description Data payload for request.denied events
+     */
+    RequestDeniedData: {
+      /** @description Request ID */
+      request_id: number;
+      /** @description New request status */
+      status: string;
+    };
+    /**
+     * RequestDeniedEvent
+     * @description A request.denied event
+     */
+    RequestDeniedEvent: {
+      data: components["schemas"]["RequestDeniedData"];
+      /** @description Event ID */
+      id: number;
+      /**
+       * Format: date-time
+       * @description Event timestamp
+       */
+      inserted_at: string;
+      /**
+       * @description Event type (enum property replaced by openapi-typescript)
+       * @enum {string}
+       */
+      type: "request.denied";
+    };
+    /**
+     * RequestResponse
+     * @description Response schema for single request
+     * @example {
+     *       "amount": 200,
+     *       "id": 789,
+     *       "label": "Payment request",
+     *       "requested_at": "2019-09-12T12:34:55Z",
+     *       "requester": {
+     *         "id": 123,
+     *         "username": "johndoe"
+     *       },
+     *       "resolved_at": null,
+     *       "responder": {
+     *         "id": 456,
+     *         "username": "janedoe"
+     *       },
+     *       "status": "pending",
+     *       "transaction_id": null
+     *     }
+     */
+    RequestResponse: {
+      /** @description Requested amount */
+      amount: number;
+      /** @description Request ID */
+      id: number;
+      /** @description Request label */
+      label?: string | null;
+      /**
+       * Format: date-time
+       * @description Request timestamp
+       */
+      requested_at: string;
+      requester: {
+        /** @description Requester user ID */
+        id?: number;
+        /** @description Requester username */
+        username?: string;
+      };
+      /**
+       * Format: date-time
+       * @description Resolution timestamp
+       */
+      resolved_at?: string | null;
+      responder: {
+        /** @description Responder user ID */
+        id?: number;
+        /** @description Responder username */
+        username?: string;
+      };
+      /** @description Request status */
+      status: string;
+      /** @description Associated transaction ID */
+      transaction_id?: number | null;
+    };
+    /**
+     * RequestsResponse
+     * @description Response schema for multiple requests
+     * @example {
+     *       "pagination": {
+     *         "limit": 20,
+     *         "page": 1,
+     *         "total": 1,
+     *         "total_pages": 1
+     *       },
+     *       "requests": [
+     *         {
+     *           "amount": 200,
+     *           "id": 789,
+     *           "label": "Payment request",
+     *           "requested_at": "2019-09-12T12:34:55Z",
+     *           "requester": {
+     *             "id": 123,
+     *             "username": "johndoe"
+     *           },
+     *           "resolved_at": null,
+     *           "responder": {
+     *             "id": 456,
+     *             "username": "janedoe"
+     *           },
+     *           "status": "pending",
+     *           "transaction_id": null
+     *         }
+     *       ]
+     *     }
+     */
+    RequestsResponse: {
+      pagination?: {
+        /** @description Items per page */
+        limit?: number;
+        /** @description Current page */
+        page?: number;
+        /** @description Total items */
+        total?: number;
+        /** @description Total pages */
+        total_pages?: number;
+      };
+      /** @description The requests list */
+      requests?: components["schemas"]["Request"][];
+    };
+    /**
+     * SendStkParams
+     * @description Parameters for sending STK
+     * @example {
+     *       "amount": 100,
+     *       "label": "Payment for services"
+     *     }
+     */
+    SendStkParams: {
+      /** @description Amount of STK to send */
+      amount: number;
+      /** @description Optional transaction label */
+      label?: string | null;
+    };
+    /**
+     * SendStkResponse
+     * @description Response schema for sending STK
+     * @example {
+     *       "amount": 100,
+     *       "from_new_balance": 900,
+     *       "success": true,
+     *       "to_new_balance": 600,
+     *       "transaction_id": 456
+     *     }
+     */
+    SendStkResponse: {
+      /** @description Amount sent */
+      amount: number;
+      /** @description Sender's new balance */
+      from_new_balance: number;
+      /** @description Whether the operation succeeded */
+      success: boolean;
+      /** @description Recipient's new balance */
+      to_new_balance: number;
+      /** @description Created transaction ID */
+      transaction_id: number;
+    };
+    /**
+     * Transaction
+     * @description A STK transaction
+     * @example {
+     *       "amount": 100,
+     *       "from": {
+     *         "id": 123,
+     *         "username": "johndoe"
+     *       },
+     *       "id": 456,
+     *       "label": "Payment for services",
+     *       "time": "2019-09-12T12:34:55Z",
+     *       "to": {
+     *         "id": 789,
+     *         "username": "janedoe"
+     *       }
+     *     }
+     */
+    Transaction: {
+      /** @description Transaction amount */
+      amount: number;
+      from: {
+        /** @description From user ID */
+        id?: number;
+        /** @description From username */
+        username?: string;
+      };
+      /** @description Transaction ID */
+      id: number;
+      /** @description Transaction label */
+      label?: string | null;
+      /**
+       * Format: date-time
+       * @description Transaction timestamp
+       */
+      time: string;
+      to: {
+        /** @description To user ID */
+        id?: number;
+        /** @description To username */
+        username?: string;
+      };
+    };
+    /**
+     * TransactionResponse
+     * @description Response schema for single transaction
+     * @example {
+     *       "amount": 100,
+     *       "from": {
+     *         "id": 123,
+     *         "username": "johndoe"
+     *       },
+     *       "id": 456,
+     *       "label": "Payment for services",
+     *       "time": "2019-09-12T12:34:55Z",
+     *       "to": {
+     *         "id": 789,
+     *         "username": "janedoe"
+     *       }
+     *     }
+     */
+    TransactionResponse: {
+      /** @description Transaction amount */
+      amount: number;
+      from: {
+        /** @description From user ID */
+        id?: number;
+        /** @description From username */
+        username?: string;
+      };
+      /** @description Transaction ID */
+      id: number;
+      /** @description Transaction label */
+      label?: string | null;
+      /**
+       * Format: date-time
+       * @description Transaction timestamp
+       */
+      time: string;
+      to: {
+        /** @description To user ID */
+        id?: number;
+        /** @description To username */
+        username?: string;
+      };
+    };
+    /**
+     * TransactionsResponse
+     * @description Response schema for multiple transactions
+     * @example {
+     *       "pagination": {
+     *         "limit": 20,
+     *         "page": 1,
+     *         "total": 1,
+     *         "total_pages": 1
+     *       },
+     *       "transactions": [
+     *         {
+     *           "amount": 100,
+     *           "from": {
+     *             "id": 123,
+     *             "username": "johndoe"
+     *           },
+     *           "id": 456,
+     *           "label": "Payment for services",
+     *           "time": "2019-09-12T12:34:55Z",
+     *           "to": {
+     *             "id": 789,
+     *             "username": "janedoe"
+     *           }
+     *         }
+     *       ]
+     *     }
+     */
+    TransactionsResponse: {
+      pagination?: {
+        /** @description Items per page */
+        limit?: number;
+        /** @description Current page */
+        page?: number;
+        /** @description Total items */
+        total?: number;
+        /** @description Total pages */
+        total_pages?: number;
+      };
+      /** @description The transactions list */
+      transactions?: components["schemas"]["Transaction"][];
+    };
+    /**
+     * TransferCompletedData
+     * @description Data payload for transfer.completed events
+     */
+    TransferCompletedData: {
+      /** @description Amount transferred */
+      amount: number;
+      /** @description Sender user ID */
+      from_id: number;
+      /** @description Role of the event recipient (sender or receiver) */
+      role: string;
+      /** @description Recipient user ID */
+      to_id: number;
+      /** @description Transaction ID */
+      transaction_id: number;
+    };
+    /**
+     * TransferCompletedEvent
+     * @description A transfer.completed event
+     */
+    TransferCompletedEvent: {
+      data: components["schemas"]["TransferCompletedData"];
+      /** @description Event ID */
+      id: number;
+      /**
+       * Format: date-time
+       * @description Event timestamp
+       */
+      inserted_at: string;
+      /**
+       * @description Event type (enum property replaced by openapi-typescript)
+       * @enum {string}
+       */
+      type: "transfer.completed";
+    };
+    /**
+     * User
+     * @description A StackCoin user
+     * @example {
+     *       "admin": false,
+     *       "balance": 1000,
+     *       "banned": false,
+     *       "id": 123,
+     *       "inserted_at": "2019-09-12T12:34:55Z",
+     *       "updated_at": "2025-09-13T10:11:12Z",
+     *       "username": "johndoe"
+     *     }
+     */
+    User: {
+      /** @description Whether user is an admin */
+      admin: boolean;
+      /** @description User's STK balance */
+      balance: number;
+      /** @description Whether user is banned */
+      banned: boolean;
+      /** @description User ID */
+      id?: number;
+      /**
+       * Format: date-time
+       * @description Creation timestamp
+       */
+      inserted_at?: string;
+      /**
+       * Format: date-time
+       * @description Update timestamp
+       */
+      updated_at?: string;
+      /** @description Username */
+      username: string;
+    };
+    /**
+     * UserResponse
+     * @description Response schema for single user
+     * @example {
+     *       "admin": false,
+     *       "balance": 1000,
+     *       "banned": false,
+     *       "id": 123,
+     *       "inserted_at": "2019-09-12T12:34:55Z",
+     *       "updated_at": "2025-09-13T10:11:12Z",
+     *       "username": "johndoe"
+     *     }
+     */
+    UserResponse: {
+      /** @description Whether user is an admin */
+      admin: boolean;
+      /** @description User's STK balance */
+      balance: number;
+      /** @description Whether user is banned */
+      banned: boolean;
+      /** @description User ID */
+      id?: number;
+      /**
+       * Format: date-time
+       * @description Creation timestamp
+       */
+      inserted_at?: string;
+      /**
+       * Format: date-time
+       * @description Update timestamp
+       */
+      updated_at?: string;
+      /** @description Username */
+      username: string;
+    };
+    /**
+     * UsersResponse
+     * @description Response schema for multiple users
+     * @example {
+     *       "pagination": {
+     *         "limit": 20,
+     *         "page": 1,
+     *         "total": 2,
+     *         "total_pages": 1
+     *       },
+     *       "users": [
+     *         {
+     *           "admin": false,
+     *           "balance": 1000,
+     *           "banned": false,
+     *           "id": 123,
+     *           "username": "johndoe"
+     *         },
+     *         {
+     *           "admin": true,
+     *           "balance": 500,
+     *           "banned": false,
+     *           "id": 456,
+     *           "username": "janedoe"
+     *         }
+     *       ]
+     *     }
+     */
+    UsersResponse: {
+      pagination?: {
+        /** @description Items per page */
+        limit?: number;
+        /** @description Current page */
+        page?: number;
+        /** @description Total items */
+        total?: number;
+        /** @description Total pages */
+        total_pages?: number;
+      };
+      /** @description The users list */
+      users?: components["schemas"]["User"][];
+    };
+  };
+  responses: never;
+  parameters: never;
+  requestBodies: never;
+  headers: never;
+  pathItems: never;
 }
 export type $defs = Record<string, never>;
 export interface operations {
-    stackcoin_discord_bot: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Discord bot response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DiscordBotResponse"];
-                };
-            };
-            /** @description Error response */
-            503: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
+  stackcoin_discord_bot: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    stackcoin_discord_guild: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                /**
-                 * @description Discord guild snowflake ID
-                 * @example 123456789012345678
-                 */
-                snowflake: string;
-            };
-            cookie?: never;
+    requestBody?: never;
+    responses: {
+      /** @description Discord bot response */
+      200: {
+        headers: {
+          [name: string]: unknown;
         };
-        requestBody?: never;
-        responses: {
-            /** @description Discord guild response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DiscordGuildResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
+        content: {
+          "application/json": components["schemas"]["DiscordBotResponse"];
         };
+      };
+      /** @description Error response */
+      503: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
     };
-    stackcoin_discord_guilds: {
-        parameters: {
-            query?: {
-                /**
-                 * @description Page number
-                 * @example 1
-                 */
-                page?: number;
-                /**
-                 * @description Items per page
-                 * @example 20
-                 */
-                limit?: number;
-                /**
-                 * @description Filter by guild name
-                 * @example My Server
-                 */
-                name?: string;
-                /**
-                 * @description Filter by Discord snowflake ID
-                 * @example 123456789012345678
-                 */
-                snowflake?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Discord guilds response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["DiscordGuildsResponse"];
-                };
-            };
-        };
+  };
+  stackcoin_discord_guild: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        /**
+         * @description Discord guild snowflake ID
+         * @example 123456789012345678
+         */
+        snowflake: string;
+      };
+      cookie?: never;
     };
-    stackcoin_events: {
-        parameters: {
-            query?: {
-                /**
-                 * @description Return events with ID greater than this value
-                 * @example 0
-                 */
-                since_id?: number;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
+    requestBody?: never;
+    responses: {
+      /** @description Discord guild response */
+      200: {
+        headers: {
+          [name: string]: unknown;
         };
-        requestBody?: never;
-        responses: {
-            /** @description Events response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["EventsResponse"];
-                };
-            };
+        content: {
+          "application/json": components["schemas"]["DiscordGuildResponse"];
         };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
     };
-    stackcoin_request: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                /**
-                 * @description Request ID
-                 * @example 789
-                 */
-                request_id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Request response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RequestResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
+  };
+  stackcoin_discord_guilds: {
+    parameters: {
+      query?: {
+        /**
+         * @description Page number
+         * @example 1
+         */
+        page?: number;
+        /**
+         * @description Items per page
+         * @example 20
+         */
+        limit?: number;
+        /**
+         * @description Filter by guild name
+         * @example My Server
+         */
+        name?: string;
+        /**
+         * @description Filter by Discord snowflake ID
+         * @example 123456789012345678
+         */
+        snowflake?: string;
+      };
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    stackcoin_requests: {
-        parameters: {
-            query?: {
-                /**
-                 * @description Role filter (requester or responder)
-                 * @example requester
-                 */
-                role?: string;
-                /**
-                 * @description Status filter
-                 * @example pending
-                 */
-                status?: string;
-                /**
-                 * @description Discord ID filter
-                 * @example 123456789
-                 */
-                discord_id?: string;
-                /**
-                 * @description Time filter - requests created after this duration ago. Formats: 30s, 5m, 2h, 3d, 1w
-                 * @example 1d
-                 */
-                since?: string;
-                /**
-                 * @description Page number
-                 * @example 1
-                 */
-                page?: number;
-                /**
-                 * @description Items per page
-                 * @example 20
-                 */
-                limit?: number;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
+    requestBody?: never;
+    responses: {
+      /** @description Discord guilds response */
+      200: {
+        headers: {
+          [name: string]: unknown;
         };
-        requestBody?: never;
-        responses: {
-            /** @description Requests response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RequestsResponse"];
-                };
-            };
-            /** @description Error response */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
+        content: {
+          "application/json": components["schemas"]["DiscordGuildsResponse"];
         };
+      };
     };
-    stackcoin_accept_request: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                /**
-                 * @description Request ID
-                 * @example 789
-                 */
-                request_id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Request action response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RequestActionResponse"];
-                };
-            };
-            /** @description Error response */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
+  };
+  stackcoin_events: {
+    parameters: {
+      query?: {
+        /**
+         * @description Return events with ID greater than this value
+         * @example 0
+         */
+        since_id?: number;
+      };
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    stackcoin_deny_request: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                /**
-                 * @description Request ID
-                 * @example 789
-                 */
-                request_id: number;
-            };
-            cookie?: never;
+    requestBody?: never;
+    responses: {
+      /** @description Events response */
+      200: {
+        headers: {
+          [name: string]: unknown;
         };
-        requestBody?: never;
-        responses: {
-            /** @description Request action response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["RequestActionResponse"];
-                };
-            };
-            /** @description Error response */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
+        content: {
+          "application/json": components["schemas"]["EventsResponse"];
         };
+      };
     };
-    stackcoin_transaction: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                /**
-                 * @description Transaction ID
-                 * @example 456
-                 */
-                transaction_id: number;
-            };
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Transaction response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TransactionResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
+  };
+  stackcoin_request: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        /**
+         * @description Request ID
+         * @example 789
+         */
+        request_id: number;
+      };
+      cookie?: never;
     };
-    stackcoin_transactions: {
-        parameters: {
-            query?: {
-                /**
-                 * @description Page number
-                 * @example 1
-                 */
-                page?: number;
-                /**
-                 * @description Items per page
-                 * @example 20
-                 */
-                limit?: number;
-                /**
-                 * @description Filter by sender user ID
-                 * @example 123
-                 */
-                from_user_id?: number;
-                /**
-                 * @description Filter by recipient user ID
-                 * @example 456
-                 */
-                to_user_id?: number;
-                /**
-                 * @description Filter by sender Discord ID
-                 * @example 123456789
-                 */
-                from_discord_id?: string;
-                /**
-                 * @description Filter by recipient Discord ID
-                 * @example 987654321
-                 */
-                to_discord_id?: string;
-                /**
-                 * @description Filter by Discord ID (sender or recipient)
-                 * @example 123456789
-                 */
-                includes_discord_id?: string;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
+    requestBody?: never;
+    responses: {
+      /** @description Request response */
+      200: {
+        headers: {
+          [name: string]: unknown;
         };
-        requestBody?: never;
-        responses: {
-            /** @description Transactions response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["TransactionsResponse"];
-                };
-            };
-            /** @description Error response */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
+        content: {
+          "application/json": components["schemas"]["RequestResponse"];
         };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
     };
-    stackcoin_user_me: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description User response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UserResponse"];
-                };
-            };
-        };
+  };
+  stackcoin_requests: {
+    parameters: {
+      query?: {
+        /**
+         * @description Role filter (requester or responder)
+         * @example requester
+         */
+        role?: string;
+        /**
+         * @description Status filter
+         * @example pending
+         */
+        status?: string;
+        /**
+         * @description Discord ID filter
+         * @example 123456789
+         */
+        discord_id?: string;
+        /**
+         * @description Time filter - requests created after this duration ago. Formats: 30s, 5m, 2h, 3d, 1w
+         * @example 1d
+         */
+        since?: string;
+        /**
+         * @description Page number
+         * @example 1
+         */
+        page?: number;
+        /**
+         * @description Items per page
+         * @example 20
+         */
+        limit?: number;
+      };
+      header?: never;
+      path?: never;
+      cookie?: never;
     };
-    stackcoin_user: {
-        parameters: {
-            query?: never;
-            header?: never;
-            path: {
-                /**
-                 * @description User ID
-                 * @example 123
-                 */
-                user_id: number;
-            };
-            cookie?: never;
+    requestBody?: never;
+    responses: {
+      /** @description Requests response */
+      200: {
+        headers: {
+          [name: string]: unknown;
         };
-        requestBody?: never;
-        responses: {
-            /** @description User response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UserResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
+        content: {
+          "application/json": components["schemas"]["RequestsResponse"];
         };
+      };
+      /** @description Error response */
+      400: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
     };
-    stackcoin_create_request: {
-        parameters: {
-            query?: never;
-            header?: {
-                /** @description Optional idempotency key. If provided, duplicate requests with the same key return the original response. */
-                "Idempotency-Key"?: string;
-            };
-            path: {
-                /**
-                 * @description Responder user ID
-                 * @example 456
-                 */
-                user_id: number;
-            };
-            cookie?: never;
-        };
-        /** @description Create request params */
-        requestBody?: {
-            content: {
-                "application/json": components["schemas"]["CreateRequestParams"];
-            };
-        };
-        responses: {
-            /** @description Create request response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["CreateRequestResponse"];
-                };
-            };
-            /** @description Error response */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-        };
+  };
+  stackcoin_accept_request: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        /**
+         * @description Request ID
+         * @example 789
+         */
+        request_id: number;
+      };
+      cookie?: never;
     };
-    stackcoin_send_stk: {
-        parameters: {
-            query?: never;
-            header?: {
-                /** @description Optional idempotency key. If provided, duplicate requests with the same key return the original response. */
-                "Idempotency-Key"?: string;
-            };
-            path: {
-                /**
-                 * @description Recipient user ID
-                 * @example 123
-                 */
-                user_id: number;
-            };
-            cookie?: never;
+    requestBody?: never;
+    responses: {
+      /** @description Request action response */
+      200: {
+        headers: {
+          [name: string]: unknown;
         };
-        /** @description Send STK params */
-        requestBody?: {
-            content: {
-                "application/json": components["schemas"]["SendStkParams"];
-            };
+        content: {
+          "application/json": components["schemas"]["RequestActionResponse"];
         };
-        responses: {
-            /** @description Send STK response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["SendStkResponse"];
-                };
-            };
-            /** @description Error response */
-            400: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            403: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            404: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
-            /** @description Error response */
-            422: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["ErrorResponse"];
-                };
-            };
+      };
+      /** @description Error response */
+      400: {
+        headers: {
+          [name: string]: unknown;
         };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      403: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
     };
-    stackcoin_users: {
-        parameters: {
-            query?: {
-                /**
-                 * @description Page number
-                 * @example 1
-                 */
-                page?: number;
-                /**
-                 * @description Items per page
-                 * @example 20
-                 */
-                limit?: number;
-                /**
-                 * @description Filter by username
-                 * @example johndoe
-                 */
-                username?: string;
-                /**
-                 * @description Filter by Discord ID
-                 * @example 123456789
-                 */
-                discord_id?: string;
-                /**
-                 * @description Filter by banned status
-                 * @example false
-                 */
-                banned?: boolean;
-                /**
-                 * @description Filter by admin status
-                 * @example true
-                 */
-                admin?: boolean;
-            };
-            header?: never;
-            path?: never;
-            cookie?: never;
-        };
-        requestBody?: never;
-        responses: {
-            /** @description Users response */
-            200: {
-                headers: {
-                    [name: string]: unknown;
-                };
-                content: {
-                    "application/json": components["schemas"]["UsersResponse"];
-                };
-            };
-        };
+  };
+  stackcoin_deny_request: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        /**
+         * @description Request ID
+         * @example 789
+         */
+        request_id: number;
+      };
+      cookie?: never;
     };
+    requestBody?: never;
+    responses: {
+      /** @description Request action response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["RequestActionResponse"];
+        };
+      };
+      /** @description Error response */
+      400: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      403: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+    };
+  };
+  stackcoin_transaction: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        /**
+         * @description Transaction ID
+         * @example 456
+         */
+        transaction_id: number;
+      };
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description Transaction response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["TransactionResponse"];
+        };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+    };
+  };
+  stackcoin_transactions: {
+    parameters: {
+      query?: {
+        /**
+         * @description Page number
+         * @example 1
+         */
+        page?: number;
+        /**
+         * @description Items per page
+         * @example 20
+         */
+        limit?: number;
+        /**
+         * @description Filter by sender user ID
+         * @example 123
+         */
+        from_user_id?: number;
+        /**
+         * @description Filter by recipient user ID
+         * @example 456
+         */
+        to_user_id?: number;
+        /**
+         * @description Filter by sender Discord ID
+         * @example 123456789
+         */
+        from_discord_id?: string;
+        /**
+         * @description Filter by recipient Discord ID
+         * @example 987654321
+         */
+        to_discord_id?: string;
+        /**
+         * @description Filter by Discord ID (sender or recipient)
+         * @example 123456789
+         */
+        includes_discord_id?: string;
+      };
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description Transactions response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["TransactionsResponse"];
+        };
+      };
+      /** @description Error response */
+      400: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+    };
+  };
+  stackcoin_user_me: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description User response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["UserResponse"];
+        };
+      };
+    };
+  };
+  stackcoin_user: {
+    parameters: {
+      query?: never;
+      header?: never;
+      path: {
+        /**
+         * @description User ID
+         * @example 123
+         */
+        user_id: number;
+      };
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description User response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["UserResponse"];
+        };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+    };
+  };
+  stackcoin_create_request: {
+    parameters: {
+      query?: never;
+      header?: {
+        /** @description Optional idempotency key. If provided, duplicate requests with the same key return the original response. */
+        "Idempotency-Key"?: string;
+      };
+      path: {
+        /**
+         * @description Responder user ID
+         * @example 456
+         */
+        user_id: number;
+      };
+      cookie?: never;
+    };
+    /** @description Create request params */
+    requestBody?: {
+      content: {
+        "application/json": components["schemas"]["CreateRequestParams"];
+      };
+    };
+    responses: {
+      /** @description Create request response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["CreateRequestResponse"];
+        };
+      };
+      /** @description Error response */
+      400: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      403: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+    };
+  };
+  stackcoin_send_stk: {
+    parameters: {
+      query?: never;
+      header?: {
+        /** @description Optional idempotency key. If provided, duplicate requests with the same key return the original response. */
+        "Idempotency-Key"?: string;
+      };
+      path: {
+        /**
+         * @description Recipient user ID
+         * @example 123
+         */
+        user_id: number;
+      };
+      cookie?: never;
+    };
+    /** @description Send STK params */
+    requestBody?: {
+      content: {
+        "application/json": components["schemas"]["SendStkParams"];
+      };
+    };
+    responses: {
+      /** @description Send STK response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["SendStkResponse"];
+        };
+      };
+      /** @description Error response */
+      400: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      403: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      404: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+      /** @description Error response */
+      422: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["ErrorResponse"];
+        };
+      };
+    };
+  };
+  stackcoin_users: {
+    parameters: {
+      query?: {
+        /**
+         * @description Page number
+         * @example 1
+         */
+        page?: number;
+        /**
+         * @description Items per page
+         * @example 20
+         */
+        limit?: number;
+        /**
+         * @description Filter by username
+         * @example johndoe
+         */
+        username?: string;
+        /**
+         * @description Filter by Discord ID
+         * @example 123456789
+         */
+        discord_id?: string;
+        /**
+         * @description Filter by banned status
+         * @example false
+         */
+        banned?: boolean;
+        /**
+         * @description Filter by admin status
+         * @example true
+         */
+        admin?: boolean;
+      };
+      header?: never;
+      path?: never;
+      cookie?: never;
+    };
+    requestBody?: never;
+    responses: {
+      /** @description Users response */
+      200: {
+        headers: {
+          [name: string]: unknown;
+        };
+        content: {
+          "application/json": components["schemas"]["UsersResponse"];
+        };
+      };
+    };
+  };
 }

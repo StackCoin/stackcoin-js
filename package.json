@@ -2,32 +2,39 @@
   "name": "stackcoin",
   "version": "0.2.0",
   "description": "TypeScript library for the StackCoin API",
+  "license": "MIT",
+  "files": [
+    "dist"
+  ],
   "type": "module",
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "import": "./dist/index.js",
-      "types": "./dist/index.d.ts"
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
     }
-  },
-  "files": ["dist"],
-  "engines": {
-    "node": ">=21.0.0"
   },
   "scripts": {
     "build": "tsup",
     "generate": "openapi-typescript ../StackCoin/openapi.json -o src/schema.d.ts",
     "typecheck": "tsc --noEmit",
-    "prepublishOnly": "pnpm run build"
+    "prepublishOnly": "pnpm run build",
+    "fmt": "oxfmt",
+    "lint": "oxlint --fix"
   },
-  "license": "MIT",
   "dependencies": {
     "openapi-fetch": "^0.13.0"
   },
   "devDependencies": {
+    "@types/node": "^25.3.5",
     "openapi-typescript": "^7.0.0",
+    "oxfmt": "^0.36.0",
+    "oxlint": "^1.51.0",
     "tsup": "^8.0.0",
     "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=21.0.0"
   }
 }

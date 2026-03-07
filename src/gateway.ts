@@ -1,38 +1,3 @@
-// Minimal global types for Node 21+ (available at runtime without DOM lib)
-/* eslint-disable no-var */
-declare function setTimeout(cb: () => void, ms: number): number;
-declare function clearTimeout(id: number): void;
-declare function setInterval(cb: () => void, ms: number): number;
-declare function clearInterval(id: number): void;
-declare const console: {
-  warn(...args: unknown[]): void;
-  error(...args: unknown[]): void;
-};
-
-declare const WebSocket: {
-  new (url: string): WebSocket;
-  readonly OPEN: number;
-};
-
-interface WebSocket {
-  readonly readyState: number;
-  onopen: ((event: unknown) => void) | null;
-  onclose: ((event: unknown) => void) | null;
-  onerror: ((event: unknown) => void) | null;
-  onmessage: ((event: MessageEvent) => void) | null;
-  send(data: string): void;
-  close(): void;
-  addEventListener(type: string, listener: (event: MessageEvent) => void): void;
-  removeEventListener(
-    type: string,
-    listener: (event: MessageEvent) => void,
-  ): void;
-}
-
-interface MessageEvent {
-  data: unknown;
-}
-
 import type { AnyEvent } from "./client.js";
 import type { Client } from "./client.js";
 import { TooManyMissedEventsError } from "./errors.js";
@@ -60,10 +25,7 @@ export class Gateway {
   private heartbeatInterval: ReturnType<typeof setInterval> | null = null;
 
   constructor(options: GatewayOptions) {
-    this.wsUrl = (options.wsUrl ?? "wss://stackcoin.world/ws").replace(
-      /\/$/,
-      "",
-    );
+    this.wsUrl = (options.wsUrl ?? "wss://stackcoin.world/ws").replace(/\/$/, "");
     this.token = options.token;
     this.client = options.client;
     this._lastEventId = options.lastEventId;
@@ -93,9 +55,7 @@ export class Gateway {
           await this.catchUpViaRest();
           // Loop back to reconnect with updated cursor
         } else if (this.running) {
-          console.warn(
-            `Gateway connection lost: ${err}. Reconnecting in 5s...`,
-          );
+          console.warn(`Gateway connection lost: ${err}. Reconnecting in 5s...`);
           await this.sleep(5000);
         }
       }
@@ -178,16 +138,14 @@ export class Gateway {
         ws.removeEventListener("message", handler);
         const reply = JSON.parse(String(event.data)) as unknown[];
 
-        if (
-          reply[3] === "phx_reply" &&
-          (reply[4] as Record<string, unknown>)?.status === "ok"
-        ) {
+        if (reply[3] === "phx_reply" && (reply[4] as Record<string, unknown>)?.status === "ok") {
           resolve();
           return;
         }
 
-        const response = (reply[4] as Record<string, unknown>)
-          ?.response as Record<string, unknown> | undefined;
+        const response = (reply[4] as Record<string, unknown>)?.response as
+          | Record<string, unknown>
+          | undefined;
         if (response?.reason === "too_many_missed_events") {
           reject(
             new TooManyMissedEventsError(
@@ -210,13 +168,7 @@ export class Gateway {
     this.heartbeatInterval = setInterval(() => {
       if (ws.readyState === WebSocket.OPEN) {
         this.refCounter++;
-        const hb = JSON.stringify([
-          null,
-          String(this.refCounter),
-          "phoenix",
-          "heartbeat",
-          {},
-        ]);
+        const hb = JSON.stringify([null, String(this.refCounter), "phoenix", "heartbeat", {}]);
         ws.send(hb);
       }
     }, 30_000);
@@ -242,10 +194,7 @@ export class Gateway {
       try {
         await handler(event);
       } catch (err) {
-        console.error(
-          `Error in ${event.type} handler for event ${event.id}:`,
-          err,
-        );
+        console.error(`Error in ${event.type} handler for event ${event.id}:`, err);
       }
     }
 
@@ -253,10 +202,7 @@ export class Gateway {
       try {
         this.onEventId(event.id);
       } catch (err) {
-        console.error(
-          `Error in onEventId callback for event ${event.id}:`,
-          err,
-        );
+        console.error(`Error in onEventId callback for event ${event.id}:`, err);
       }
     }
   }
