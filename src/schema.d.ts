@@ -657,6 +657,8 @@ export interface components {
      * @description Data payload for request.denied events
      */
     RequestDeniedData: {
+      /** @description User ID that denied the request */
+      denied_by_id: number;
       /** @description Request ID */
       request_id: number;
       /** @description New request status */
